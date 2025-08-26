@@ -1,0 +1,56 @@
+.mi-claseprueba {
+    color: goldenrod;
+    font-size: 90px;
+    text-align: center;
+}
+
+
+
+body {
+    /* 🖼️ AQUÍ VA TU IMAGEN DE FONDO */
+    background-image: url('../../imagenes/fondobarber.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+
+.mi-claseprueba {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.equipo-container {
+  text-align: center;
+}
+
+.equipo-container h2 {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.botones button {
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border: none;
+  background-color: #222;
+  color: #fff;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.botones button:hover {
+  background-color: #444;
+}
