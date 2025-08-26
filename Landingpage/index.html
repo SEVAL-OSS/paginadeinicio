@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>thelyonstyle</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="../imagenes/heraldica.png" alt="Logo">
+      <h1>THELIONSTYLE</h1>
+      <span>Montreal</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#equipo">Nuestro Equipo</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#reserva">Reserva</a></li>
+        <li><a href="#tienda">Tienda</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+    </nav>
+    <div class="icons">
+      <i class="fa fa-search"></i>
+      <i class="fa fa-shopping-bag"></i>
+      <i class="fa fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Sección principal -->
+  <section class="hero">
+    <div class="hero-texto">
+      <h3><em>Donde el estilo</em></h3>
+      <h1>HONRA<br>LA TRADICIÓN</h1>
+      <p>
+        Chez The Lion Style, nous nous sommes spécialisés dans les goûts et les besoins des hommes, nous établissant clairement comme un salon de coiffure.
+      </p>
+      <a href="#reserva" class="btn">RESERVAR AHORA <i class="fa fa-calendar"></i></a>
+    </div>
+  </section>
+
+  <!-- NUEVA SECCIÓN: NUESTRO EQUIPO -->
+  <section id="equipo" class="equipo-section">
+    <div class="fade-in">
+      <h2 class="section-title">NUESTRO EQUIPO</h2>
+      <p class="section-subtitle">
+        Conoce a nuestros profesionales especializados en el arte de la barbería clásica y moderna, 
+        comprometidos con ofrecerte el mejor servicio y estilo.
+      </p>
+    </div>
+    
+    <div class="miembro">
+  <div class="miembro-img">
+    <img src="../imagenes/Angel.jpg" alt="Eder">
+  </div>
+  <div class="miembro-info">
+    <h3>Angel Tamayo</h3>
+    <p>Beard Specialist</p>
+  </div>
+</div>
+      
+      <div class="miembro">
+  <div class="miembro-img">
+    <img src="../imagenes/Khaled.jpg" alt="Eder">
+  </div>
+  <div class="miembro-info">
+    <h3>Khaled Bantana</h3>
+    <p>Beard Specialist</p>
+  </div>
+</div>
+      
+      <div class="miembro">
+  <div class="miembro-img">
+    <img src="../imagenes/Eder.jpg" alt="Eder">
+  </div>
+  <div class="miembro-info">
+    <h3>Eder Rodriguez</h3>
+    <p>Beard Specialist</p>
+  </div>
+</div>
+      
+     <div class="miembro">
+  <div class="miembro-img">
+    <img src="../imagenes/Diana.jpg" alt="Eder">
+  </div>
+  <div class="miembro-info">
+    <h3>Diana Perez</h3>
+    <p>Lashista</p>
+  </div>
+</div>
+      
+       <div class="miembro">
+  <div class="miembro-img">
+    <img src="../imagenes/Adrian.jpg" alt="Eder">
+  </div>
+  <div class="miembro-info">
+    <h3>Adrian Demeza</h3>
+    <p>Style Consultant</p>
+  </div>
+</div>
+
+  <!-- NUEVA SECCIÓN: TIENDA -->
+  <section id="tienda" class="tienda-section">
+    <div class="tienda-header fade-in">
+      <h2 class="section-title">NUESTRA TIENDA</h2>
+      <p class="section-subtitle">
+        Descubre nuestra tienda con venta online, con productos profesionales y exclusivos para el cuidado de la barba. 
+        Ahora te lo enviamos a casa.
+      </p>
+    </div>
+    
+    <div class="tienda-grid fade-in">
+      <div class="producto">
+        <div class="producto-img">
+          <i class="fas fa-cut"></i>
+        </div>
+        <div class="producto-info">
+          <h3>Herramientas Profesionales</h3>
+          <p>Tijeras, navajas y máquinas de corte de la más alta calidad para un acabado perfecto.</p>
+        </div>
+      </div>
+      
+      <div class="producto">
+        <div class="producto-img">
+          <i class="fas fa-soap"></i>
+        </div>
+        <div class="producto-info">
+          <h3>Productos de Cuidado</h3>
+          <p>Champús, acondicionadores y tratamientos especializados para todo tipo de cabello.</p>
+        </div>
+      </div>
+      
+      <div class="producto">
+        <div class="producto-img">
+          <i class="fas fa-spray-can"></i>
+        </div>
+        <div class="producto-info">
+          <h3>Styling & Fijación</h3>
+          <p>Ceras, pomadas y sprays para mantener tu estilo perfecto durante todo el día.</p>
+        </div>
+      </div>
+      
+      <div class="producto">
+        <div class="producto-img">
+          <i class="fas fa-beard"></i>
+        </div>
+        <div class="producto-info">
+          <h3>Cuidado de Barba</h3>
+          <p>Aceites, bálsamos y cepillos especializados para el cuidado y mantenimiento de la barba.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // EFECTO DE SCROLL EN LA BARRA DE NAVEGACIÓN
+    window.addEventListener('scroll', () => {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 100) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // ANIMACIONES DE SCROLL SUAVE
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    // TODOS LOS DESVANECIMIENTOS DE LOS ELEMENTOS
+    document.querySelectorAll('.fade-in').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+
+ <!-- NUEVA SECCIÓN FOOTER O FONDO DE LA PAGINA -->
+
+ <footer class="footer">
+  <div class="footer-contact">
+    <div class="sucursal">
+      <h4>THELIONSTYLE® Montreal</h4>
+      <p>📍 El Chicó, Montreal, Canadá</p>
+      <p>📞 Llámanos al +1 514 123 4567 o <a href="#contacto">escríbenos aquí</a></p>
+    </div>
+    <div class="sucursal">
+      <h4>THELIONSTYLE® Laval</h4>
+      <p>📍 Puente Largo, Laval, Canadá</p>
+      <p>📞 Llámanos al +1 514 987 6543 o <a href="#contacto">escríbenos aquí</a></p>
+    </div>
+  </div>
+
+  <div class="footer-links">
+    <a href="#">Política de Privacidad</a>
+    <a href="#">Términos de Servicio</a>
+    <a href="#">Política de Reembolso</a>
+    <a href="#">Política de Envíos</a>
+    <a href="#">Política de Reservas</a>
+    <a href="#">Quiénes Somos</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+  </div>
+
+  <div class="footer-copy">
+    <p>©2025 THELIONSTYLE® - TODOS LOS DERECHOS RESERVADOS.</p>
+  </div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>
